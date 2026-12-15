@@ -6,8 +6,10 @@
   <a href="#líneas-de-investigación"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/tab-lineas-dark.png"><img src="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/tab-lineas-light.png" height="50" alt="Líneas"></picture></a><a href="#herramientas"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/tab-herramientas-dark.png"><img src="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/tab-herramientas-light.png" height="50" alt="Herramientas"></picture></a><a href="#código-de-artículos"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/tab-articulos-dark.png"><img src="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/tab-articulos-light.png" height="50" alt="Código de artículos"></picture></a><a href="#sobre-el-laboratorio"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/tab-lab-dark.png"><img src="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/tab-lab-light.png" height="50" alt="Sobre el laboratorio"></picture></a>
 </p>
 
-<p align="center"><b>Recursos, herramientas y código de las publicaciones del laboratorio.</b><br>
-Todo el código es abierto: puedes usarlo, adaptarlo y citarlo.</p>
+<p align="center">Somos el <b>Laboratorio de Lingüística Computacional y Digital</b> del ILA (Universidad de Cádiz).<br>
+Aquí reunimos los <b>recursos</b>, las <b>herramientas</b> y el <b>código</b> de nuestras publicaciones. Si investigas, das clase o estudias lingüística o PLN, puedes reproducir nuestros resultados, reutilizar los datos o usar las herramientas directamente en el navegador.</p>
+
+<p align="center"><b>Todo es abierto: puedes usarlo, adaptarlo y citarlo.</b></p>
 
 ## Líneas de investigación
 
