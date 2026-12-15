@@ -8,9 +8,11 @@
 
 ## ¿Quiénes somos?
 
-<p>Somos el <b>Laboratorio de Lingüística Computacional y Digital</b> del Instituto de Investigación en Lingüística Aplicada (ILA) de la Universidad de Cádiz.</p>
+<p>Somos el <b>Laboratorio de Lingüística Computacional y Digital</b> del <a href="https://ila.uca.es/">Instituto de Investigación en Lingüística Aplicada (ILA)</a> de la <a href="https://www.uca.es/">Universidad de Cádiz</a>.</p>
 
 <p>En esta organización publicamos los <b>recursos</b> y las <b>herramientas</b> que desarrollamos en el seno del laboratorio, junto con el <b>código y los datos de nuestras publicaciones</b>.</p>
+
+<p>Si utilizas alguno de estos materiales, consulta <a href="#-cómo-citar">cómo citarlo</a>.</p>
 
 ## Líneas de investigación
 
@@ -44,9 +46,9 @@ A continuación se listan nuestros artículos por año. Cada uno enlaza a su rep
 
 <sub>Los repositorios se nombran con las iniciales de quien firma, el año y un título breve; por ejemplo, <code>IMM-2026-leyes-estadisticas-textos-generados</code>.</sub>
 
-#### En revisión
+#### En prensa
 
-- Moyano-Moreno, I. (en revisión). «Enfoque híbrido para la extracción automática de terminología en el dominio de la lingüística de corpus: hacia la sistematización del léxico especializado». <i>Círculo de Lingüística Aplicada a la Comunicación</i>.  
+- Moyano-Moreno, I. (en prensa). «Enfoque híbrido para la extracción automática de terminología en el dominio de la lingüística de corpus: hacia la sistematización del léxico especializado». <i>Círculo de Lingüística Aplicada a la Comunicación</i>.  
   <a href="https://github.com/COMP-ILA/IMM-2026-extraccion-terminologica-hibrida"><img src="https://img.shields.io/badge/GitHub-c%C3%B3digo_y_datos-24292f?style=plastic&logo=github&logoColor=white" alt="Código y datos en GitHub"></a> <img src="https://img.shields.io/badge/l%C3%ADnea-terminolog%C3%ADa_computacional-7C5CC4?style=plastic&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTMgNGgxMGw4IDgtOCA4SDN6Ii8%2BPGNpcmNsZSBjeD0iOCIgY3k9IjEyIiByPSIxLjYiIGZpbGw9IndoaXRlIi8%2BPC9zdmc%2B" alt="Línea: Terminología computacional"> <a href="https://doi.org/10.5281/zenodo.24019068"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24019068-4A7BD0?style=plastic&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEwIDEzYTUgNSAwIDAgMCA3LjU0LjU0bDMtM2E1IDUgMCAwIDAtNy4wNy03LjA3bC0xLjcyIDEuNzEiLz48cGF0aCBkPSJNMTQgMTFhNSA1IDAgMCAwLTcuNTQtLjU0bC0zIDNhNSA1IDAgMCAwIDcuMDcgNy4wN2wxLjcxLTEuNzEiLz48L3N2Zz4%3D" alt="DOI 10.5281/zenodo.24019068"></a>
 
 #### 2027
@@ -60,6 +62,8 @@ A continuación se listan nuestros artículos por año. Cada uno enlaza a su rep
   <a href="https://github.com/COMP-ILA/IMM-2026-leyes-estadisticas-textos-generados"><img src="https://img.shields.io/badge/GitHub-c%C3%B3digo_y_datos-24292f?style=plastic&logo=github&logoColor=white" alt="Código y datos en GitHub"></a> <img src="https://img.shields.io/badge/l%C3%ADnea-estilometr%C3%ADa_y_clasificaci%C3%B3n_de_textos-D9674A?style=plastic&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTMgNWgxMk0zIDloN00zIDEzaDQiLz48Y2lyY2xlIGN4PSIxNSIgY3k9IjE0IiByPSI0Ii8%2BPHBhdGggZD0iTTE4IDE3bDMuNSAzLjUiLz48L3N2Zz4%3D" alt="Línea: Estilometría y clasificación de textos"> <a href="https://doi.org/10.5281/zenodo.24306545"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24306545-4A7BD0?style=plastic&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEwIDEzYTUgNSAwIDAgMCA3LjU0LjU0bDMtM2E1IDUgMCAwIDAtNy4wNy03LjA3bC0xLjcyIDEuNzEiLz48cGF0aCBkPSJNMTQgMTFhNSA1IDAgMCAwLTcuNTQtLjU0bC0zIDNhNSA1IDAgMCAwIDcuMDcgNy4wN2wxLjcxLTEuNzEiLz48L3N2Zz4%3D" alt="DOI 10.5281/zenodo.24306545"></a>
 - Bernal Ortiz, F., Moyano Moreno, I. y Crespo Miguel, M. (2026). «Machine-Generated vs. Human Texts: A Hybrid Approach to Forensic Feature-Based Text Classification».  
   <a href="https://github.com/COMP-ILA/FBO-IMM-MCM-2026-textos-generados-vs-humanos"><img src="https://img.shields.io/badge/GitHub-c%C3%B3digo_y_datos-24292f?style=plastic&logo=github&logoColor=white" alt="Código y datos en GitHub"></a> <img src="https://img.shields.io/badge/l%C3%ADnea-estilometr%C3%ADa_y_clasificaci%C3%B3n_de_textos-D9674A?style=plastic&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTMgNWgxMk0zIDloN00zIDEzaDQiLz48Y2lyY2xlIGN4PSIxNSIgY3k9IjE0IiByPSI0Ii8%2BPHBhdGggZD0iTTE4IDE3bDMuNSAzLjUiLz48L3N2Zz4%3D" alt="Línea: Estilometría y clasificación de textos">
+- Moyano-Moreno, I. (2026). «Extracción de neologismos en Twitter/X: el léxico emergente de la comunidad hispanohablante de streaming». En S. A. Flores Borjabad y J. A. Nisa Ávila (coords.), <i>Perspectivas interdisciplinares en lengua, literatura y traducción: desde las raíces clásicas hasta la era de la inteligencia artificial</i> (pp. 259-279). Tirant lo Blanch.  
+  <a href="https://github.com/COMP-ILA/IMM-2026-neologismos-streaming"><img src="https://img.shields.io/badge/GitHub-c%C3%B3digo_y_datos-24292f?style=plastic&logo=github&logoColor=white" alt="Código y datos en GitHub"></a> <img src="https://img.shields.io/badge/l%C3%ADnea-creaci%C3%B3n_de_recursos-2E5BBA?style=plastic&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3QgeD0iNCIgeT0iMyIgd2lkdGg9IjE2IiBoZWlnaHQ9IjUiIHJ4PSIxIi8%2BPHJlY3QgeD0iNiIgeT0iMTAiIHdpZHRoPSIxNCIgaGVpZ2h0PSI1IiByeD0iMSIvPjxyZWN0IHg9IjMiIHk9IjE3IiB3aWR0aD0iMTUiIGhlaWdodD0iNSIgcng9IjEiLz48L3N2Zz4%3D" alt="Línea: Creación de recursos">
 
 <table>
 <tr>
