@@ -13,7 +13,7 @@ Recursos, herramientas y código de las publicaciones del laboratorio. Todo el c
 | **Creación de recursos** | Lexicones, terminologías, corpus y diccionarios |
 | **Terminología computacional** | Extracción de términos, bases terminológicas y ontologías |
 | **Chatbots** | Asistentes virtuales, consulta de recursos propios y evaluación |
-| **Atribución de autoría** | Estilometría y clasificación de textos |
+| **Estilometría y clasificación de textos** | Análisis estilométrico, clasificación de textos y detección de texto generado |
 | **Herramientas auxiliares** | Apoyo a otras tareas del ILA, automatización e interfaces |
 
 Puedes filtrar los repositorios por tipo con los temas [`herramienta`](https://github.com/orgs/COMP-ILA/repositories?q=topic%3Aherramienta) y [`articulo`](https://github.com/orgs/COMP-ILA/repositories?q=topic%3Aarticulo).
@@ -29,9 +29,9 @@ Puedes filtrar los repositorios por tipo con los temas [`herramienta`](https://g
 
 Código y datos para reproducir los resultados de nuestras publicaciones. Cada repositorio se nombra con las iniciales de quien firma, el año y un título breve.
 
-- **[IMM-2026-extraccion-terminologica-hibrida](https://github.com/COMP-ILA/IMM-2026-extraccion-terminologica-hibrida):** inventario terminológico de la lingüística de corpus (inglés) y código de la extracción híbrida (TF-IDF y C-value). Moyano-Moreno, I. «Enfoque híbrido para la extracción automática de terminología en el dominio de la lingüística de corpus», *CLAC* (en revisión). [Datos en Zenodo](https://doi.org/10.5281/zenodo.24019068). · *Terminología computacional*
-- **[IMM-2026-leyes-estadisticas-textos-generados](https://github.com/COMP-ILA/IMM-2026-leyes-estadisticas-textos-generados):** código y resultados: leyes de Zipf, Heaps y brevedad para detectar textos generados por LLM en español. Moyano-Moreno, I. «Las leyes estadísticas del lenguaje como marcador de estilo para la detección de textos robóticos en español», *Linguamática*. [Código en Zenodo](https://doi.org/10.5281/zenodo.24306545). · *Atribución de autoría*
-- **[IMM-2027-desacuerdo-anotacion-terminologica](https://github.com/COMP-ILA/IMM-2027-desacuerdo-anotacion-terminologica):** resultados de los análisis de acuerdo entre anotadores en la anotación terminológica (métricas de acuerdo, estadísticas comparativas y tablas resumen). Moyano-Moreno, I. «Defining the Boundaries of Specialized Language: Inter-Annotator (Dis)Agreement in Terminological Annotation» (2027). · *Terminología computacional*
+- **[IMM-2026-extraccion-terminologica-hibrida](https://github.com/COMP-ILA/IMM-2026-extraccion-terminologica-hibrida):** inventario terminológico de la lingüística de corpus (inglés) y código de la extracción híbrida (TF-IDF y C-value). Moyano-Moreno, I. «Enfoque híbrido para la extracción automática de terminología en el dominio de la lingüística de corpus», *CLAC* (en revisión). [Datos en Zenodo](https://doi.org/10.5281/zenodo.24019068). [L=Terminología computacional]
+- **[IMM-2026-leyes-estadisticas-textos-generados](https://github.com/COMP-ILA/IMM-2026-leyes-estadisticas-textos-generados):** código y resultados: leyes de Zipf, Heaps y brevedad para detectar textos generados por LLM en español. Moyano-Moreno, I. «Las leyes estadísticas del lenguaje como marcador de estilo para la detección de textos robóticos en español», *Linguamática*. [Código en Zenodo](https://doi.org/10.5281/zenodo.24306545). [L=Estilometría y clasificación de textos]
+- **[IMM-2027-desacuerdo-anotacion-terminologica](https://github.com/COMP-ILA/IMM-2027-desacuerdo-anotacion-terminologica):** resultados de los análisis de acuerdo entre anotadores en la anotación terminológica (métricas de acuerdo, estadísticas comparativas y tablas resumen). Moyano-Moreno, I. «Defining the Boundaries of Specialized Language: Inter-Annotator (Dis)Agreement in Terminological Annotation» (2027). [L=Terminología computacional]
 
 ---
 
