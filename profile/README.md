@@ -8,10 +8,9 @@
 
 ## ¿Quiénes somos?
 
-<p>Somos el <b>Laboratorio de Lingüística Computacional y Digital</b> del ILA (Universidad de Cádiz).<br>
-Aquí reunimos los <b>recursos</b>, las <b>herramientas</b> y el <b>código</b> de nuestras publicaciones. Si investigas, das clase o estudias lingüística o PLN, puedes reproducir nuestros resultados, reutilizar los datos o usar las herramientas directamente en el navegador.</p>
+<p>Somos el <b>Laboratorio de Lingüística Computacional y Digital</b> del Instituto de Investigación en Lingüística Aplicada (ILA) de la Universidad de Cádiz.</p>
 
-<p><b>Todo es abierto: puedes usarlo, adaptarlo y <a href="#-cómo-citar">citarlo</a>.</b></p>
+<p>En esta organización publicamos los <b>recursos</b> y las <b>herramientas</b> que desarrollamos en el seno del laboratorio, junto con el <b>código y los datos de nuestras publicaciones</b>.</p>
 
 ## Líneas de investigación
 
