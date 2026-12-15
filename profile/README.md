@@ -79,22 +79,10 @@ Resultados de los análisis de acuerdo entre anotadores: métricas de acuerdo, e
 
 ## Sobre el laboratorio
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p align="center">
+  <a href="https://ila.uca.es/laboratorio-de-linguistica-computacional/"><img src="https://img.shields.io/badge/%F0%9F%8C%90_web-Laboratorio_de_Ling%C3%BC%C3%ADstica_Computacional_%C2%B7_ILA-1E3A8A?style=for-the-badge&labelColor=F6C744" alt="Web del laboratorio en el ILA"></a>
+  <a href="https://circuigramas.substack.com"><img src="https://img.shields.io/badge/colaboramos_en-Circuigramas-2E5BBA?style=for-the-badge&labelColor=1E3A8A" alt="Colaboramos en Circuigramas"></a>
+</p>
 
-### 🌐 Web
-[Laboratorio de Lingüística Computacional](https://ila.uca.es/laboratorio-de-linguistica-computacional/) en la web del Instituto de Investigación en Lingüística Aplicada (ILA), Universidad de Cádiz.
-
-</td>
-<td width="50%" valign="top">
-
-### 📰 Divulgación
-[Circuigramas](https://circuigramas.substack.com), revista digital de divulgación del procesamiento del lenguaje natural.
-
-</td>
-</tr>
-</table>
-
-> [!TIP]
-> ¿Usas nuestro código o datos en un trabajo? Cita la publicación de cada repositorio: encontrarás el formato en su archivo `CITATION.cff` o en su DOI de Zenodo.
+<p align="center"><sub>Circuigramas es una revista digital de divulgación del procesamiento del lenguaje natural.<br>
+Si usas nuestro código o datos, cita la publicación de cada repositorio (archivo <code>CITATION.cff</code> o DOI de Zenodo).</sub></p>
