@@ -9,7 +9,7 @@
 <p align="center">Somos el <b>Laboratorio de Lingüística Computacional y Digital</b> del ILA (Universidad de Cádiz).<br>
 Aquí reunimos los <b>recursos</b>, las <b>herramientas</b> y el <b>código</b> de nuestras publicaciones. Si investigas, das clase o estudias lingüística o PLN, puedes reproducir nuestros resultados, reutilizar los datos o usar las herramientas directamente en el navegador.</p>
 
-<p align="center"><b>Todo es abierto: puedes usarlo, adaptarlo y citarlo.</b></p>
+<p align="center"><b>Todo es abierto: puedes usarlo, adaptarlo y <a href="#-cómo-citar">citarlo</a>.</b></p>
 
 ## Líneas de investigación
 
