@@ -13,10 +13,6 @@ Todo el código es abierto: puedes usarlo, adaptarlo y citarlo.</p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/lineas-dark.png"><img src="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/lineas-light.png" alt="Cinco líneas: creación de recursos; terminología computacional; chatbots; estilometría y clasificación de textos; herramientas auxiliares"></picture>
 
-<p align="center">
-  🛠️ <a href="https://github.com/COMP-ILA/repositories?q=topic%3Aherramienta"><b>Herramientas</b></a> &nbsp;&nbsp;·&nbsp;&nbsp; 📄 <a href="https://github.com/COMP-ILA/repositories?q=topic%3Aarticulo"><b>Código de artículos</b></a> &nbsp;&nbsp;·&nbsp;&nbsp; 🗂️ <a href="https://github.com/COMP-ILA/repositories"><b>Todos los repositorios</b></a>
-</p>
-
 ## Herramientas
 
 <sub><a href="https://github.com/COMP-ILA/repositories?q=topic%3Aherramienta">ver todas en GitHub →</a></sub>
