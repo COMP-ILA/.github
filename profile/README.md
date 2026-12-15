@@ -13,6 +13,10 @@ Todo el código es abierto: puedes usarlo, adaptarlo y citarlo.</p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/lineas-dark.png"><img src="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/lineas-light.png" alt="Cinco líneas: creación de recursos; terminología computacional; chatbots; estilometría y clasificación de textos; herramientas auxiliares"></picture>
 
+<p align="center">
+  <a href="https://github.com/COMP-ILA/repositories?q=topic%3Aherramienta"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/btn-herramientas-dark.png"><img src="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/btn-herramientas-light.png" alt="Ver solo herramientas" width="300"></picture></a> <a href="https://github.com/COMP-ILA/repositories?q=topic%3Aarticulo"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/btn-articulos-dark.png"><img src="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/btn-articulos-light.png" alt="Ver solo código de artículos" width="300"></picture></a> <a href="https://github.com/COMP-ILA/repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/btn-todos-dark.png"><img src="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/btn-todos-light.png" alt="Ver todos los repositorios" width="300"></picture></a>
+</p>
+
 ## Herramientas
 
 <table>
@@ -37,7 +41,7 @@ Código y datos para reproducir los resultados de nuestras publicaciones. Cada r
 
 <table>
 <tr>
-<td valign="top" width="33%">
+<td valign="top" width="50%">
 
 ### [Extracción terminológica híbrida](https://github.com/COMP-ILA/IMM-2026-extraccion-terminologica-hibrida)
 
@@ -48,7 +52,7 @@ Inventario terminológico de la lingüística de corpus (inglés) y código de l
 <sub>Moyano-Moreno, I. «Enfoque híbrido para la extracción automática de terminología en el dominio de la lingüística de corpus». <i>CLAC</i> (en revisión).</sub>
 
 </td>
-<td valign="top" width="33%">
+<td valign="top" width="50%">
 
 ### [Leyes estadísticas y textos generados](https://github.com/COMP-ILA/IMM-2026-leyes-estadisticas-textos-generados)
 
@@ -59,7 +63,9 @@ Leyes de Zipf, Heaps y brevedad para detectar textos generados por LLM en españ
 <sub>Moyano-Moreno, I. «Las leyes estadísticas del lenguaje como marcador de estilo para la detección de textos robóticos en español». <i>Linguamática</i>.</sub>
 
 </td>
-<td valign="top" width="33%">
+</tr>
+<tr>
+<td valign="top" width="50%">
 
 ### [Desacuerdo en la anotación terminológica](https://github.com/COMP-ILA/IMM-2027-desacuerdo-anotacion-terminologica)
 
@@ -68,6 +74,17 @@ Resultados de los análisis de acuerdo entre anotadores: métricas de acuerdo, e
 <img src="https://img.shields.io/badge/tipo-art%C3%ADculo-2E5BBA?style=flat-square&labelColor=1E3A8A" alt="Artículo"> <img src="https://img.shields.io/badge/L-Terminolog%C3%ADa_computacional-E0A800?style=flat-square" alt="Línea: Terminología computacional"> <img src="https://img.shields.io/badge/licencia-CC_BY_4.0-5A6382?style=flat-square" alt="Licencia CC BY 4.0">
 
 <sub>Moyano-Moreno, I. «Defining the Boundaries of Specialized Language: Inter-Annotator (Dis)Agreement in Terminological Annotation» (2027).</sub>
+
+</td>
+<td valign="top" width="50%">
+
+### [Textos generados frente a textos humanos](https://github.com/COMP-ILA/FBO-IMM-MCM-2026-textos-generados-vs-humanos)
+
+Métricas de clasificación y pruebas de hipótesis para distinguir textos escritos por personas y generados por IA en español (corpus ROBOT-TALK).
+
+<img src="https://img.shields.io/badge/tipo-art%C3%ADculo-2E5BBA?style=flat-square&labelColor=1E3A8A" alt="Artículo"> <img src="https://img.shields.io/badge/L-Estilometr%C3%ADa_y_clasificaci%C3%B3n_de_textos-D9674A?style=flat-square" alt="Línea: Estilometría y clasificación de textos">
+
+<sub>Bernal Ortiz, F., Moyano Moreno, I. y Crespo Miguel, M. «Machine-Generated vs. Human Texts: A Hybrid Approach to Forensic Feature-Based Text Classification» (2026).</sub>
 
 </td>
 </tr>
@@ -86,15 +103,9 @@ Encontrarás la referencia en su archivo `CITATION.cff` o en su DOI de Zenodo.
 </tr>
 </table>
 
-<p align="center">
-  <a href="https://github.com/COMP-ILA/repositories?q=topic%3Aherramienta"><img src="https://img.shields.io/badge/filtrar-herramientas-F6C744?style=for-the-badge&labelColor=1E3A8A" alt="Ver solo herramientas"></a> <a href="https://github.com/COMP-ILA/repositories?q=topic%3Aarticulo"><img src="https://img.shields.io/badge/filtrar-art%C3%ADculos-2E5BBA?style=for-the-badge&labelColor=1E3A8A" alt="Ver solo artículos"></a> <a href="https://github.com/COMP-ILA/repositories"><img src="https://img.shields.io/badge/ver-todos_los_repositorios-5A6382?style=for-the-badge&labelColor=1E3A8A" alt="Ver todos los repositorios"></a>
-</p>
-
 ## Sobre el laboratorio
 
 <p align="center">
-  <a href="https://ila.uca.es/laboratorio-de-linguistica-computacional/"><img src="https://img.shields.io/badge/%F0%9F%8C%90_web-Laboratorio_de_Ling%C3%BC%C3%ADstica_Computacional_%C2%B7_ILA-1E3A8A?style=for-the-badge&labelColor=F6C744" alt="Web del laboratorio en el ILA"></a>
-  <a href="https://circuigramas.substack.com"><img src="https://img.shields.io/badge/colaboramos_en-Circuigramas-2E5BBA?style=for-the-badge&labelColor=1E3A8A" alt="Colaboramos en Circuigramas"></a>
+  <a href="https://ila.uca.es/laboratorio-de-linguistica-computacional/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/web-dark.png"><img src="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/web-light.png" alt="Nuestra página en la web del ILA" width="460"></picture></a>
+  <a href="https://circuigramas.substack.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/circuigramas-dark.png"><img src="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/circuigramas-light.png" alt="Colaboramos en Circuigramas, revista de divulgación del procesamiento del lenguaje natural" width="460"></picture></a>
 </p>
-
-<p align="center"><sub>Circuigramas es una revista digital de divulgación del procesamiento del lenguaje natural.</sub></p>
