@@ -37,7 +37,7 @@ Código y datos para reproducir los resultados de nuestras publicaciones. Cada r
 
 ## Sobre el laboratorio
 
-- Web: [laboratorio en la web del ILA](https://github.com/COMP-ILA/lab-info)
+- Web: [Laboratorio de Lingüística Computacional en el ILA](https://ila.uca.es/laboratorio-de-linguistica-computacional/)
 - Divulgación: [Circuigramas](https://circuigramas.substack.com), revista de divulgación del procesamiento del lenguaje natural
 
 ¿Usas nuestro código en un trabajo? Cita la publicación correspondiente de *Código de artículos*.
