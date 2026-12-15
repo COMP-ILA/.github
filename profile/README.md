@@ -23,7 +23,7 @@ Todo el código es abierto: puedes usarlo, adaptarlo y citarlo.</p>
 
 Herramienta pedagógica para quien se inicia en el PLN: convierte archivos de texto plano (.txt) en formatos de datos estructurados.
 
-<img src="https://img.shields.io/badge/tipo-herramienta-F6C744?style=flat-square&labelColor=1E3A8A" alt="Herramienta"> <img src="https://img.shields.io/badge/L-Herramientas_auxiliares-1E3A8A?style=flat-square" alt="Línea: Herramientas auxiliares"> <img src="https://img.shields.io/badge/licencia-MIT-5A6382?style=flat-square" alt="Licencia MIT"> <a href="https://doi.org/10.5281/zenodo.18494400"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18494400-4A7BD0?style=flat-square" alt="DOI 10.5281/zenodo.18494400"></a>
+<img src="https://img.shields.io/badge/tipo-herramienta-F6C744?style=flat-square&labelColor=1E3A8A" alt="Herramienta"> <img src="https://img.shields.io/badge/L-Herramientas_auxiliares-7C5CC4?style=flat-square" alt="Línea: Herramientas auxiliares"> <img src="https://img.shields.io/badge/licencia-MIT-5A6382?style=flat-square" alt="Licencia MIT"> <a href="https://doi.org/10.5281/zenodo.18494400"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18494400-4A7BD0?style=flat-square" alt="DOI 10.5281/zenodo.18494400"></a>
 
 <a href="https://isabel-mm.github.io/IS-A-BUILDER/"><img src="https://img.shields.io/badge/%E2%96%B6-%C3%BAsala_en_l%C3%ADnea-F6C744?style=for-the-badge&labelColor=1E3A8A" alt="Úsala en línea"></a>
 
@@ -43,7 +43,7 @@ Código y datos para reproducir los resultados de nuestras publicaciones. Cada r
 
 Inventario terminológico de la lingüística de corpus (inglés) y código de la extracción híbrida con TF-IDF y C-value.
 
-<img src="https://img.shields.io/badge/tipo-art%C3%ADculo-2E5BBA?style=flat-square&labelColor=1E3A8A" alt="Artículo"> <img src="https://img.shields.io/badge/L-Terminolog%C3%ADa_computacional-1E3A8A?style=flat-square" alt="Línea: Terminología computacional"> <img src="https://img.shields.io/badge/licencia-MIT-5A6382?style=flat-square" alt="Licencia MIT"> <a href="https://doi.org/10.5281/zenodo.24019068"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24019068-4A7BD0?style=flat-square" alt="DOI 10.5281/zenodo.24019068"></a>
+<img src="https://img.shields.io/badge/tipo-art%C3%ADculo-2E5BBA?style=flat-square&labelColor=1E3A8A" alt="Artículo"> <img src="https://img.shields.io/badge/L-Terminolog%C3%ADa_computacional-E0A800?style=flat-square" alt="Línea: Terminología computacional"> <img src="https://img.shields.io/badge/licencia-MIT-5A6382?style=flat-square" alt="Licencia MIT"> <a href="https://doi.org/10.5281/zenodo.24019068"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24019068-4A7BD0?style=flat-square" alt="DOI 10.5281/zenodo.24019068"></a>
 
 <sub>Moyano-Moreno, I. «Enfoque híbrido para la extracción automática de terminología en el dominio de la lingüística de corpus». <i>CLAC</i> (en revisión).</sub>
 
@@ -54,7 +54,7 @@ Inventario terminológico de la lingüística de corpus (inglés) y código de l
 
 Leyes de Zipf, Heaps y brevedad para detectar textos generados por LLM en español: código y resultados.
 
-<img src="https://img.shields.io/badge/tipo-art%C3%ADculo-2E5BBA?style=flat-square&labelColor=1E3A8A" alt="Artículo"> <img src="https://img.shields.io/badge/L-Estilometr%C3%ADa_y_clasificaci%C3%B3n_de_textos-1E3A8A?style=flat-square" alt="Línea: Estilometría y clasificación de textos"> <img src="https://img.shields.io/badge/licencia-MIT-5A6382?style=flat-square" alt="Licencia MIT"> <a href="https://doi.org/10.5281/zenodo.24306545"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24306545-4A7BD0?style=flat-square" alt="DOI 10.5281/zenodo.24306545"></a>
+<img src="https://img.shields.io/badge/tipo-art%C3%ADculo-2E5BBA?style=flat-square&labelColor=1E3A8A" alt="Artículo"> <img src="https://img.shields.io/badge/L-Estilometr%C3%ADa_y_clasificaci%C3%B3n_de_textos-D9674A?style=flat-square" alt="Línea: Estilometría y clasificación de textos"> <img src="https://img.shields.io/badge/licencia-MIT-5A6382?style=flat-square" alt="Licencia MIT"> <a href="https://doi.org/10.5281/zenodo.24306545"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24306545-4A7BD0?style=flat-square" alt="DOI 10.5281/zenodo.24306545"></a>
 
 <sub>Moyano-Moreno, I. «Las leyes estadísticas del lenguaje como marcador de estilo para la detección de textos robóticos en español». <i>Linguamática</i>.</sub>
 
@@ -65,7 +65,7 @@ Leyes de Zipf, Heaps y brevedad para detectar textos generados por LLM en españ
 
 Resultados de los análisis de acuerdo entre anotadores: métricas de acuerdo, estadísticas comparativas y tablas resumen.
 
-<img src="https://img.shields.io/badge/tipo-art%C3%ADculo-2E5BBA?style=flat-square&labelColor=1E3A8A" alt="Artículo"> <img src="https://img.shields.io/badge/L-Terminolog%C3%ADa_computacional-1E3A8A?style=flat-square" alt="Línea: Terminología computacional"> <img src="https://img.shields.io/badge/licencia-CC_BY_4.0-5A6382?style=flat-square" alt="Licencia CC BY 4.0">
+<img src="https://img.shields.io/badge/tipo-art%C3%ADculo-2E5BBA?style=flat-square&labelColor=1E3A8A" alt="Artículo"> <img src="https://img.shields.io/badge/L-Terminolog%C3%ADa_computacional-E0A800?style=flat-square" alt="Línea: Terminología computacional"> <img src="https://img.shields.io/badge/licencia-CC_BY_4.0-5A6382?style=flat-square" alt="Licencia CC BY 4.0">
 
 <sub>Moyano-Moreno, I. «Defining the Boundaries of Specialized Language: Inter-Annotator (Dis)Agreement in Terminological Annotation» (2027).</sub>
 
