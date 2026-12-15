@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/banner.png" alt="COMP-ILA · Laboratorio de Lingüística Computacional y Digital · ILA, Universidad de Cádiz">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/banner-dark.png"><img src="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/banner-light.png" alt="Instituto de Investigación en Lingüística Aplicada (UCA) · Laboratorio de Lingüística Computacional y Digital"></picture>
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@ Todo el código es abierto: puedes usarlo, adaptarlo y citarlo.</p>
 
 ## Líneas de investigación
 
-<img src="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/lineas.png" alt="Cinco líneas: creación de recursos; terminología computacional; chatbots; estilometría y clasificación de textos; herramientas auxiliares">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/lineas-dark.png"><img src="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/lineas-light.png" alt="Cinco líneas: creación de recursos; terminología computacional; chatbots; estilometría y clasificación de textos; herramientas auxiliares"></picture>
 
 ## Herramientas
 
@@ -73,6 +73,19 @@ Resultados de los análisis de acuerdo entre anotadores: métricas de acuerdo, e
 </tr>
 </table>
 
+<table>
+<tr>
+<td>
+
+### 📌 Cómo citar
+
+**¿Usas nuestro código o datos en un trabajo? Cita la publicación de cada repositorio.**
+Encontrarás la referencia en su archivo `CITATION.cff` o en su DOI de Zenodo.
+
+</td>
+</tr>
+</table>
+
 <p align="center">
   <a href="https://github.com/COMP-ILA/repositories?q=topic%3Aherramienta"><img src="https://img.shields.io/badge/filtrar-herramientas-F6C744?style=for-the-badge&labelColor=1E3A8A" alt="Ver solo herramientas"></a> <a href="https://github.com/COMP-ILA/repositories?q=topic%3Aarticulo"><img src="https://img.shields.io/badge/filtrar-art%C3%ADculos-2E5BBA?style=for-the-badge&labelColor=1E3A8A" alt="Ver solo artículos"></a> <a href="https://github.com/COMP-ILA/repositories"><img src="https://img.shields.io/badge/ver-todos_los_repositorios-5A6382?style=for-the-badge&labelColor=1E3A8A" alt="Ver todos los repositorios"></a>
 </p>
@@ -84,5 +97,4 @@ Resultados de los análisis de acuerdo entre anotadores: métricas de acuerdo, e
   <a href="https://circuigramas.substack.com"><img src="https://img.shields.io/badge/colaboramos_en-Circuigramas-2E5BBA?style=for-the-badge&labelColor=1E3A8A" alt="Colaboramos en Circuigramas"></a>
 </p>
 
-<p align="center"><sub>Circuigramas es una revista digital de divulgación del procesamiento del lenguaje natural.<br>
-Si usas nuestro código o datos, cita la publicación de cada repositorio (archivo <code>CITATION.cff</code> o DOI de Zenodo).</sub></p>
+<p align="center"><sub>Circuigramas es una revista digital de divulgación del procesamiento del lenguaje natural.</sub></p>
