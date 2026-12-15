@@ -40,9 +40,9 @@ Herramienta pedagógica para quien se inicia en el PLN: convierte archivos de te
 
 ## Publicaciones
 
-<sub><a href="https://github.com/COMP-ILA/repositories?q=topic%3Aarticulo">ver todos en GitHub →</a></sub>
+<sub><a href="https://github.com/COMP-ILA/repositories?q=topic%3Apublicacion">ver todas en GitHub →</a></sub>
 
-A continuación se listan nuestros artículos por año. Cada uno enlaza a su repositorio, con el código y los datos para reproducir los resultados.
+A continuación se listan nuestras publicaciones por año. Cada una enlaza a su repositorio, con el código y los datos para reproducir los resultados.
 
 <sub>Los repositorios se nombran con las iniciales de quien firma, el año y un título breve; por ejemplo, <code>IMM-2026-leyes-estadisticas-textos-generados</code>.</sub>
 
