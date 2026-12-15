@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="#líneas-de-investigación"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/tab-lineas-dark.png"><img src="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/tab-lineas-light.png" height="50" alt="Líneas"></picture></a><a href="#herramientas"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/tab-herramientas-dark.png"><img src="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/tab-herramientas-light.png" height="50" alt="Herramientas"></picture></a><a href="#código-de-artículos"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/tab-articulos-dark.png"><img src="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/tab-articulos-light.png" height="50" alt="Código de artículos"></picture></a><a href="#sobre-el-laboratorio"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/tab-lab-dark.png"><img src="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/tab-lab-light.png" height="50" alt="Sobre el laboratorio"></picture></a>
+  <a href="#líneas-de-investigación"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/tab-lineas-dark.png"><img src="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/tab-lineas-light.png" height="50" alt="Líneas"></picture></a><a href="#herramientas"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/tab-herramientas-dark.png"><img src="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/tab-herramientas-light.png" height="50" alt="Herramientas"></picture></a><a href="#codigo-de-articulos"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/tab-articulos-dark.png"><img src="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/tab-articulos-light.png" height="50" alt="Código de artículos"></picture></a><a href="#sobre-el-laboratorio"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/tab-lab-dark.png"><img src="https://raw.githubusercontent.com/COMP-ILA/.github/main/profile/img/tab-lab-light.png" height="50" alt="Sobre el laboratorio"></picture></a>
 </p>
 
 <p align="center"><b>Recursos, herramientas y código de las publicaciones del laboratorio.</b><br>
@@ -17,9 +17,9 @@ Todo el código es abierto: puedes usarlo, adaptarlo y citarlo.</p>
   🛠️ <a href="https://github.com/COMP-ILA/repositories?q=topic%3Aherramienta"><b>Herramientas</b></a> &nbsp;&nbsp;·&nbsp;&nbsp; 📄 <a href="https://github.com/COMP-ILA/repositories?q=topic%3Aarticulo"><b>Código de artículos</b></a> &nbsp;&nbsp;·&nbsp;&nbsp; 🗂️ <a href="https://github.com/COMP-ILA/repositories"><b>Todos los repositorios</b></a>
 </p>
 
-## Herramientas
+<a id="herramientas"></a>
 
-<sub><a href="https://github.com/COMP-ILA/repositories?q=topic%3Aherramienta">ver todas en GitHub →</a></sub>
+## Herramientas <sub>(<a href="https://github.com/COMP-ILA/repositories?q=topic%3Aherramienta">ver todas en GitHub →</a>)</sub>
 
 <table>
 <tr>
@@ -37,9 +37,9 @@ Herramienta pedagógica para quien se inicia en el PLN: convierte archivos de te
 </tr>
 </table>
 
-## Código de artículos
+<a id="codigo-de-articulos"></a>
 
-<sub><a href="https://github.com/COMP-ILA/repositories?q=topic%3Aarticulo">ver todos en GitHub →</a></sub>
+## Código de artículos <sub>(<a href="https://github.com/COMP-ILA/repositories?q=topic%3Aarticulo">ver todos en GitHub →</a>)</sub>
 
 Código y datos para reproducir los resultados de nuestras publicaciones. Cada repositorio se nombra con las iniciales de quien firma, el año y un título breve.
 
